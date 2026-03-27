@@ -1,0 +1,41 @@
+body{
+     
+    height: 90vh;
+    background-color: black; 
+    border-radius: 15px;
+    box-shadow: 0 0  10px blue;
+}
+
+h1  {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: yellow;
+  text-align: center;
+  font-size: 50px;
+}
+.box{
+    font-family: "Barriecito", system-ui;
+    font-weight:500;
+    font-style: normal;
+    color: blue;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 30px;
+    margin: 50px auto;
+
+    margin-top: 200px;
+    max-width: 500%;
+    width: 80%;
+    
+    border: 3px solid gold;
+
+}
+.punchline{
+    font-family: "Barriecito", system-ui;
+    font-weight:500;
+    font-style: normal;
+    color:green;
+    font-size: 25px;
+    text-align: center;
+}
